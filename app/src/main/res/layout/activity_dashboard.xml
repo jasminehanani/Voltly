@@ -1,0 +1,516 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/dashboardMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/voltly_blush"
+    android:fillViewport="true"
+    android:clipToPadding="false"
+    android:paddingBottom="32dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:src="@drawable/voltly_logo"
+            android:contentDescription="Voltly logo"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your electricity, simplified."
+            android:textColor="@color/voltly_text"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="28dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to Voltly!"
+            android:textColor="@color/voltly_claret"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Keep track of your monthly electricity expenses."
+            android:textColor="@color/voltly_text"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="20dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_white_card"
+            android:padding="18dp"
+            android:elevation="3dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Latest Bill"
+                android:textColor="@color/voltly_claret"
+                android:textStyle="bold"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/latestBillMonth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No bills saved yet"
+                android:textColor="@color/voltly_text"
+                android:textSize="15sp"
+                android:layout_marginTop="12dp" />
+
+            <TextView
+                android:id="@+id/latestBillCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="RM 0.00"
+                android:textColor="@color/voltly_claret"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:layout_marginTop="6dp" />
+
+            <TextView
+                android:id="@+id/latestBillUnits"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 kWh"
+                android:textColor="@color/voltly_muted"
+                android:textSize="13sp"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Saved Bills Overview"
+            android:textColor="@color/voltly_claret"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="26dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View Summary By Year"
+            android:textColor="@color/voltly_text"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp"/>
+
+        <Spinner
+            android:id="@+id/dashboardYearSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="@drawable/spinner_background"
+            android:popupBackground="@color/voltly_white"
+            android:paddingStart="16dp"
+            android:paddingEnd="44dp"
+            android:spinnerMode="dropdown"
+            android:layout_marginBottom="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/rounded_white_card"
+                android:padding="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Electricity Usage"
+                    android:textColor="@color/voltly_muted"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/overviewUnits"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0 kWh"
+                    android:textColor="@color/voltly_claret"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/rounded_white_card"
+                android:padding="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rebate Saved"
+                    android:textColor="@color/voltly_muted"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/overviewSavings"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="RM 0.00"
+                    android:textColor="@color/voltly_claret"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/rounded_white_card"
+                android:padding="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Billing Period"
+                    android:textColor="@color/voltly_muted"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/overviewPeriod"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0 periods"
+                    android:textColor="@color/voltly_claret"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/rounded_white_card"
+                android:padding="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Total Charges"
+                    android:textColor="@color/voltly_muted"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/overviewCharges"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="RM 0.00"
+                    android:textColor="@color/voltly_claret"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Latest Bill Breakdown"
+            android:textColor="@color/voltly_claret"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="26dp"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_white_card"
+            android:padding="18dp"
+            android:elevation="2dp">
+
+            <TextView
+                android:id="@+id/breakdownBillLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Latest saved bill"
+                android:textColor="@color/voltly_claret"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your electricity usage is charged in stages. Each stage has its own rate, and the rate increases as your usage goes up."
+                android:textColor="@color/voltly_muted"
+                android:textSize="13sp"
+                android:lineSpacingExtra="3dp"
+                android:layout_marginBottom="20dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tier 1  •  First 200 kWh"
+                android:textColor="@color/voltly_text"
+                android:textStyle="bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rate: RM 0.218 per kWh"
+                android:textColor="@color/voltly_muted"
+                android:textSize="12sp"
+                android:layout_marginTop="3dp" />
+
+            <TextView
+                android:id="@+id/tierOneCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 kWh used  •  RM 0.00"
+                android:textColor="@color/voltly_claret"
+                android:textSize="14sp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="6dp" />
+
+            <ProgressBar
+                android:id="@+id/tierOneProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="10dp"
+                android:max="100"
+                android:progress="0"
+                android:progressTint="@color/voltly_claret"
+                android:progressBackgroundTint="#F4D8E1"
+                android:layout_marginBottom="20dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tier 2  •  Next 100 kWh"
+                android:textColor="@color/voltly_text"
+                android:textStyle="bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rate: RM 0.334 per kWh"
+                android:textColor="@color/voltly_muted"
+                android:textSize="12sp"
+                android:layout_marginTop="3dp" />
+
+            <TextView
+                android:id="@+id/tierTwoCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 kWh used  •  RM 0.00"
+                android:textColor="@color/voltly_claret"
+                android:textSize="14sp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="6dp" />
+
+            <ProgressBar
+                android:id="@+id/tierTwoProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="10dp"
+                android:max="100"
+                android:progress="0"
+                android:progressTint="#A94765"
+                android:progressBackgroundTint="#F4D8E1"
+                android:layout_marginBottom="20dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tier 3  •  Next 300 kWh"
+                android:textColor="@color/voltly_text"
+                android:textStyle="bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rate: RM 0.516 per kWh"
+                android:textColor="@color/voltly_muted"
+                android:textSize="12sp"
+                android:layout_marginTop="3dp" />
+
+            <TextView
+                android:id="@+id/tierThreeCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 kWh used  •  RM 0.00"
+                android:textColor="@color/voltly_claret"
+                android:textSize="14sp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="6dp" />
+
+            <ProgressBar
+                android:id="@+id/tierThreeProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="10dp"
+                android:max="100"
+                android:progress="0"
+                android:progressTint="#D18A43"
+                android:progressBackgroundTint="#F4D8E1"
+                android:layout_marginBottom="20dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tier 4  •  Next 300 kWh"
+                android:textColor="@color/voltly_text"
+                android:textStyle="bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rate: RM 0.546 per kWh"
+                android:textColor="@color/voltly_muted"
+                android:textSize="12sp"
+                android:layout_marginTop="3dp" />
+
+            <TextView
+                android:id="@+id/tierFourCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 kWh used  •  RM 0.00"
+                android:textColor="@color/voltly_claret"
+                android:textSize="14sp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="6dp" />
+
+            <ProgressBar
+                android:id="@+id/tierFourProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="10dp"
+                android:max="100"
+                android:progress="0"
+                android:progressTint="#E3B8C6"
+                android:progressBackgroundTint="#F4D8E1" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#F4D8E1"
+                android:layout_marginTop="22dp"
+                android:layout_marginBottom="16dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bill Summary"
+                android:textColor="@color/voltly_claret"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/breakdownTotalCharges"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Total Charges: RM 0.00"
+                android:textColor="@color/voltly_text"
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/breakdownRebate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rebate Savings: RM 0.00"
+                android:textColor="@color/voltly_text"
+                android:textSize="14sp"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/breakdownFinalCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Final Cost: RM 0.00"
+                android:textColor="@color/voltly_claret"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/dashboardCalculateButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate New Bill"
+            android:textColor="@color/voltly_white"
+            android:backgroundTint="@color/voltly_claret"
+            android:layout_marginTop="24dp" />
+
+        <Button
+            android:id="@+id/dashboardHistoryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Bill History"
+            android:textColor="@color/voltly_claret"
+            android:backgroundTint="@color/voltly_white"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/dashboardAboutButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About Voltly"
+            android:textColor="@color/voltly_claret"
+            android:backgroundTint="@color/voltly_white"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+
+</ScrollView>

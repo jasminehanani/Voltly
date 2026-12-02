@@ -4,13 +4,15 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/voltly_blush"
-    android:fillViewport="true">
+    android:fillViewport="true"
+    android:clipToPadding="false">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="24dp">
+        android:padding="20dp">
+
 
         <ImageView
             android:layout_width="120dp"
@@ -21,112 +23,130 @@
             android:contentDescription="Voltly logo"
             android:scaleType="fitCenter" />
 
-
         <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_gravity="center_horizontal"
-            android:text="Get to know Voltly"
-            android:textColor="@color/voltly_text"
-            android:textSize="14sp"
-            android:layout_marginBottom="24dp" />
-
-        <TextView
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="About Voltly"
             android:textColor="@color/voltly_claret"
             android:textSize="26sp"
             android:textStyle="bold" />
 
-        <LinearLayout
+        <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:background="@color/voltly_white"
-            android:gravity="center_horizontal"
-            android:orientation="vertical"
-            android:padding="20dp">
-
-            <FrameLayout
-                android:layout_width="140dp"
-                android:layout_height="140dp"
-                android:layout_gravity="center_horizontal"
-                android:background="@drawable/profile_circle"
-                android:padding="4dp">
-
-                <ImageView
-                    android:id="@+id/profileImage"
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:background="@drawable/profile_image_background"
-                    android:clipToOutline="true"
-                    android:contentDescription="Student profile picture"
-                    android:scaleType="centerCrop"
-                    android:src="@drawable/jasmine_profile" />
-
-            </FrameLayout>
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:gravity="center"
-                android:text="Jasmine Hanani binti Ahmad Tajuddin Fazikrilhakim"
-                android:textColor="@color/voltly_claret"
-                android:textSize="18sp"
-                android:textStyle="bold" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
-                android:text="Student ID: 2024661824"
-                android:textColor="@color/voltly_text"
-                android:textSize="14sp" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:text="ICT602"
-                android:textColor="@color/voltly_claret"
-                android:textSize="16sp"
-                android:textStyle="bold" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="4dp"
-                android:gravity="center"
-                android:text="Mobile Technology and Development"
-                android:textColor="@color/voltly_text"
-                android:textSize="14sp" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="6dp"
-                android:gravity="center"
-                android:text="Bachelor of Computer Science (Hons.) Netcentric Computing\nUniversiti Teknologi MARA (UiTM), Shah Alam"
-                android:textColor="@color/voltly_muted"
-                android:textSize="13sp" />
-
-        </LinearLayout>
-
+            android:layout_marginTop="5dp"
+            android:text="Get to know the application and its creator."
+            android:textColor="@color/voltly_text"
+            android:textSize="14sp" />
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:background="@color/voltly_white"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/rounded_white_card"
+            android:elevation="2dp"
             android:orientation="vertical"
             android:padding="18dp">
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="About the Application"
+                android:text="Student Profile"
+                android:textColor="@color/voltly_claret"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <FrameLayout
+                    android:layout_width="88dp"
+                    android:layout_height="100dp"
+                    android:background="@drawable/profile_circle"
+                    android:padding="3dp">
+
+                    <ImageView
+                        android:id="@+id/profileImage"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/profile_image_background"
+                        android:clipToOutline="true"
+                        android:contentDescription="Student profile picture"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/jasmine_profile" />
+
+                </FrameLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Jasmine Hanani binti Ahmad Tajuddin Fazikrilhakim"
+                        android:textColor="@color/voltly_text"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="Student ID: 2024661824"
+                        android:textColor="@color/voltly_text"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="ICT602 - Mobile Technology and Development"
+                        android:textColor="@color/voltly_text"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="Bachelor of Computer Science (Hons.) Netcentric Computing"
+                        android:textColor="@color/voltly_muted"
+                        android:textSize="11sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="UiTM Shah Alam"
+                        android:textColor="@color/voltly_muted"
+                        android:textSize="11sp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/rounded_white_card"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="About the App"
                 android:textColor="@color/voltly_claret"
                 android:textSize="18sp"
                 android:textStyle="bold" />
@@ -140,20 +160,43 @@
                 android:textSize="14sp"
                 android:lineSpacingExtra="4dp" />
 
+            <Button
+                android:id="@+id/howToUseButton"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="16dp"
+                android:backgroundTint="@color/voltly_claret"
+                android:text="How to Use Voltly"
+                android:textAllCaps="false"
+                android:textColor="@color/voltly_white" />
+
+            <TextView
+                android:id="@+id/githubLinkText"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:background="@color/voltly_blush"
+                android:gravity="center"
+                android:text="View GitHub Repository"
+                android:textColor="@color/voltly_claret"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
         </LinearLayout>
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:background="@color/voltly_white"
+            android:background="@drawable/rounded_white_card"
+            android:elevation="2dp"
             android:orientation="vertical"
             android:padding="18dp">
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="How to Use Voltly"
+                android:text="Tips &amp; Guide"
                 android:textColor="@color/voltly_claret"
                 android:textSize="18sp"
                 android:textStyle="bold" />
@@ -161,73 +204,37 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:text="1. Select a billing month and year from the drop-down lists on the main page."
+                android:layout_marginTop="14dp"
+                android:text="• Use the Dashboard to view your saved bill summary and electricity usage."
                 android:textColor="@color/voltly_text"
-                android:textSize="14sp"
+                android:textSize="13sp"
                 android:lineSpacingExtra="4dp" />
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
-                android:text="2. Enter your electricity usage in kWh. The accepted range is 1 to 1000 units."
+                android:text="• Calculate your bill by selecting a month, year, electricity usage and rebate percentage."
                 android:textColor="@color/voltly_text"
-                android:textSize="14sp"
+                android:textSize="13sp"
                 android:lineSpacingExtra="4dp" />
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
-                android:text="3. Adjust the rebate slider to select a percentage between 0% and 5%."
+                android:text="• Visit Bill History to view and filter your saved records by year."
                 android:textColor="@color/voltly_text"
-                android:textSize="14sp"
+                android:textSize="13sp"
                 android:lineSpacingExtra="4dp" />
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
-                android:text="4. Tap Calculate Bill to calculate your total charges and final cost after rebate. The result is displayed on the main page and saved to the local database."
+                android:text="• Select a bill to view its details, edit its information or delete the record."
                 android:textColor="@color/voltly_text"
-                android:textSize="14sp"
-                android:lineSpacingExtra="4dp" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:text="5. Tap View Bill History to see your saved bills. Select a year to filter the records."
-                android:textColor="@color/voltly_text"
-                android:textSize="14sp"
-                android:lineSpacingExtra="4dp" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:text="6. Tap View Details on a bill record to view its electricity usage, total charges, rebate and final cost."
-                android:textColor="@color/voltly_text"
-                android:textSize="14sp"
-                android:lineSpacingExtra="4dp" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:text="7. On the Bill Details page, tap Edit Bill to modify the electricity usage or rebate percentage. Save your changes to update the record."
-                android:textColor="@color/voltly_text"
-                android:textSize="14sp"
-                android:lineSpacingExtra="4dp" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:text="8. Tap Delete Bill if you want to remove a saved bill record."
-                android:textColor="@color/voltly_text"
-                android:textSize="14sp"
+                android:textSize="13sp"
                 android:lineSpacingExtra="4dp" />
 
         </LinearLayout>
@@ -236,7 +243,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:background="@color/voltly_white"
+            android:background="@drawable/rounded_white_card"
+            android:elevation="2dp"
             android:orientation="vertical"
             android:padding="18dp">
 
@@ -251,10 +259,10 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
+                android:layout_marginTop="12dp"
                 android:text="• First 200 kWh: RM 0.218 per kWh\n• Next 100 kWh: RM 0.334 per kWh\n• Next 300 kWh: RM 0.516 per kWh\n• Next 300 kWh: RM 0.546 per kWh"
                 android:textColor="@color/voltly_text"
-                android:textSize="14sp"
+                android:textSize="13sp"
                 android:lineSpacingExtra="6dp" />
 
             <TextView
@@ -263,35 +271,8 @@
                 android:layout_marginTop="14dp"
                 android:text="Final Cost = Total Charges − (Total Charges × Rebate Percentage)"
                 android:textColor="@color/voltly_claret"
-                android:textSize="14sp"
+                android:textSize="13sp"
                 android:textStyle="bold" />
-
-        </LinearLayout>
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:background="@color/voltly_white"
-            android:orientation="vertical"
-            android:padding="18dp">
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Application Website"
-                android:textColor="@color/voltly_claret"
-                android:textSize="18sp"
-                android:textStyle="bold" />
-
-            <TextView
-                android:id="@+id/githubLinkText"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
-                android:text="GitHub repository link will be added."
-                android:textColor="@color/voltly_claret"
-                android:textSize="14sp" />
 
         </LinearLayout>
 
@@ -299,7 +280,6 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
-            android:layout_marginBottom="12dp"
             android:gravity="center"
             android:text="© 2026 Voltly. All rights reserved."
             android:textColor="@color/voltly_muted"
@@ -308,12 +288,13 @@
         <Button
             android:id="@+id/backAboutButton"
             android:layout_width="match_parent"
-            android:layout_height="55dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="16dp"
             android:layout_marginBottom="12dp"
+            android:backgroundTint="@color/voltly_claret"
             android:text="Back to Calculator"
             android:textAllCaps="false"
-            android:textColor="@color/voltly_white"
-            android:backgroundTint="@color/voltly_claret" />
+            android:textColor="@color/voltly_white" />
 
     </LinearLayout>
 

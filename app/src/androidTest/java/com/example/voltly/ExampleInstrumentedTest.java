@@ -1,4 +1,4 @@
-package com.example.wattwise;
+package com.example.voltly;
 
 import android.content.Context;
 
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
     public void useAppContext() {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
-        assertEquals("com.example.wattwise", appContext.getPackageName());
+        assertEquals("com.example.voltly", appContext.getPackageName());
     }
 }

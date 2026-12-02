@@ -1,4 +1,4 @@
-package com.example.wattwise;
+package com.example.voltly;
 
 import android.database.Cursor;
 import android.os.Bundle;

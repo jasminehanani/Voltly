@@ -1,4 +1,4 @@
-package com.example.wattwise;
+package com.example.voltly;
 
 import org.junit.Test;
 

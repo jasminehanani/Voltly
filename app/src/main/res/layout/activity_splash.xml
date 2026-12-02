@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/voltly_blush"
+    android:padding="28dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="155dp"
+            android:layout_height="155dp"
+            android:src="@drawable/voltly_logo"
+            android:contentDescription="Voltly logo"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="V O L T L Y"
+            android:textColor="@color/voltly_claret"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your electricity, simplified."
+            android:textColor="@color/voltly_text"
+            android:textSize="16sp"
+            android:layout_marginTop="12dp" />
+
+        <View
+            android:layout_width="55dp"
+            android:layout_height="3dp"
+            android:background="@color/voltly_yellow"
+            android:layout_marginTop="35dp"
+            android:layout_marginBottom="35dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Powering a smarter home."
+            android:textColor="@color/voltly_claret"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Let's make every unit count."
+            android:textColor="@color/voltly_muted"
+            android:textSize="14sp"
+            android:layout_marginTop="10dp"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingBottom="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PREPARING YOUR DASHBOARD..."
+            android:textColor="@color/voltly_claret"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="14dp" />
+
+        <ProgressBar
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            android:indeterminate="true"
+            android:indeterminateTint="@color/voltly_claret"
+            style="@android:style/Widget.ProgressBar.Horizontal" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="A smarter way to manage your electricity."
+            android:textColor="@color/voltly_muted"
+            android:textSize="11sp"
+            android:layout_marginTop="14dp"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+</LinearLayout>

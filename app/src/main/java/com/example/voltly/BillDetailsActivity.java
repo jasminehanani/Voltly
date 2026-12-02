@@ -1,4 +1,4 @@
-package com.example.wattwise;
+package com.example.voltly;
 
 import android.app.AlertDialog;
 import android.content.Intent;

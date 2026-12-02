@@ -1,4 +1,4 @@
-package com.example.wattwise;
+package com.example.voltly;
 
 import android.content.ContentValues;
 import android.content.Context;
@@ -10,7 +10,7 @@ import java.util.Calendar;
 
 public class DatabaseHelper extends SQLiteOpenHelper {
 
-    private static final String DATABASE_NAME = "WattWise.db";
+    private static final String DATABASE_NAME = "Voltly.db";
     private static final int DATABASE_VERSION = 3;
 
     private static final String TABLE_BILLS = "bills";

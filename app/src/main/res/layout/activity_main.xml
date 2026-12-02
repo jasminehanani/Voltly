@@ -31,133 +31,227 @@
             android:text="Your monthly electricity bill calculator"
             android:textColor="@color/voltly_text"
             android:textSize="14sp"
-            android:layout_marginBottom="24dp"/>
+            android:layout_marginBottom="28dp"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Calculate Your Bill"
             android:textColor="@color/voltly_claret"
-            android:textSize="21sp"
-            android:textStyle="bold"
-            android:layout_marginBottom="16dp"/>
+            android:textSize="23sp"
+            android:textStyle="bold"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Select Month"
-            android:textColor="@color/voltly_claret"
-            android:textStyle="bold"
-            android:layout_marginBottom="8dp"/>
-
-        <Spinner
-            android:id="@+id/monthSpinner"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:background="@drawable/spinner_background"
-            android:popupBackground="@color/voltly_white"
-            android:paddingStart="16dp"
-            android:paddingEnd="44dp"
-            android:spinnerMode="dropdown"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Select Year"
-            android:textColor="@color/voltly_claret"
-            android:textStyle="bold"
-            android:layout_marginTop="16dp"
-            android:layout_marginBottom="8dp"/>
-
-        <Spinner
-            android:id="@+id/yearSpinner"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:background="@drawable/spinner_background"
-            android:popupBackground="@color/voltly_white"
-            android:paddingStart="16dp"
-            android:paddingEnd="44dp"
-            android:spinnerMode="dropdown"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Electricity Usage (kWh)"
-            android:textColor="@color/voltly_claret"
-            android:textStyle="bold"
-            android:layout_marginTop="20dp"
-            android:layout_marginBottom="8dp"/>
-
-        <EditText
-            android:id="@+id/unitsInput"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:hint="Enter units (1 - 1000)"
-            android:inputType="number"
-            android:textColor="@color/voltly_text"
-            android:textColorHint="#B08B98"
-            android:padding="12dp"
-            android:backgroundTint="@color/voltly_claret"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Rebate Percentage"
-            android:textColor="@color/voltly_claret"
-            android:textStyle="bold"
-            android:layout_marginTop="20dp"/>
-
-        <TextView
-            android:id="@+id/rebateValue"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="0%"
-            android:textColor="@color/voltly_claret"
-            android:textSize="20sp"
-            android:textStyle="bold"
-            android:layout_marginTop="8dp"/>
-
-        <SeekBar
-            android:id="@+id/rebateSeekBar"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:max="5"
-            android:progress="0"
-            android:progressTint="@color/voltly_claret"
-            android:thumbTint="@color/voltly_claret"/>
-
-        <Button
-            android:id="@+id/calculateButton"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:text="Calculate Bill"
-            android:textColor="@color/voltly_white"
-            android:backgroundTint="@color/voltly_claret"
-            android:layout_marginTop="24dp"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Calculation Results"
-            android:textColor="@color/voltly_claret"
-            android:textSize="20sp"
-            android:textStyle="bold"
-            android:layout_marginTop="28dp"
-            android:layout_marginBottom="12dp"/>
+            android:text="Estimate your monthly electricity expenses with ease."
+            android:textColor="@color/voltly_muted"
+            android:textSize="13sp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="20dp"/>
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:background="@color/voltly_white"
-            android:padding="18dp">
+            android:background="@drawable/rounded_white_card"
+            android:elevation="3dp"
+            android:padding="20dp">
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Total Charges"
+                android:text="BILLING PERIOD"
+                android:textColor="@color/voltly_claret"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select Month"
+                android:textColor="@color/voltly_text"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp"/>
+
+            <Spinner
+                android:id="@+id/monthSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/spinner_background"
+                android:popupBackground="@color/voltly_white"
+                android:paddingStart="16dp"
+                android:paddingEnd="44dp"
+                android:spinnerMode="dropdown"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select Year"
+                android:textColor="@color/voltly_text"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="8dp"/>
+
+            <Spinner
+                android:id="@+id/yearSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/spinner_background"
+                android:popupBackground="@color/voltly_white"
+                android:paddingStart="16dp"
+                android:paddingEnd="44dp"
+                android:spinnerMode="dropdown"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/voltly_blush"
+                android:layout_marginTop="22dp"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ELECTRICITY USAGE"
+                android:textColor="@color/voltly_claret"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Electricity Usage (kWh)"
+                android:textColor="@color/voltly_text"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp"/>
+
+            <EditText
+                android:id="@+id/unitsInput"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Enter units (1 - 1000)"
+                android:inputType="number"
+                android:textColor="@color/voltly_text"
+                android:textColorHint="#B08B98"
+                android:padding="12dp"
+                android:backgroundTint="@color/voltly_claret"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Enter the total electricity units consumed during the selected month."
                 android:textColor="@color/voltly_muted"
+                android:textSize="12sp"
+                android:layout_marginTop="6dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/voltly_blush"
+                android:layout_marginTop="22dp"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="REBATE"
+                android:textColor="@color/voltly_claret"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rebate Percentage"
+                android:textColor="@color/voltly_text"
+                android:textStyle="bold"
                 android:textSize="14sp"/>
+
+            <TextView
+                android:id="@+id/rebateValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0%"
+                android:textColor="@color/voltly_claret"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"/>
+
+            <SeekBar
+                android:id="@+id/rebateSeekBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="5"
+                android:progress="0"
+                android:progressTint="@color/voltly_claret"
+                android:thumbTint="@color/voltly_claret"
+                android:layout_marginTop="4dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Slide to select a rebate between 0% and 5%."
+                android:textColor="@color/voltly_muted"
+                android:textSize="12sp"
+                android:layout_marginTop="4dp"/>
+
+            <Button
+                android:id="@+id/calculateButton"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:text="Calculate My Bill"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/voltly_white"
+                android:backgroundTint="@color/voltly_claret"
+                android:layout_marginTop="26dp"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Results"
+            android:textColor="@color/voltly_claret"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Here's your estimated electricity bill."
+            android:textColor="@color/voltly_muted"
+            android:textSize="13sp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="14dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_white_card"
+            android:elevation="3dp"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TOTAL CHARGES"
+                android:textColor="@color/voltly_muted"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"/>
 
             <TextView
                 android:id="@+id/totalChargesText"
@@ -165,16 +259,25 @@
                 android:layout_height="wrap_content"
                 android:text="RM 0.00"
                 android:textColor="@color/voltly_text"
-                android:textSize="22sp"
+                android:textSize="23sp"
                 android:textStyle="bold"
-                android:layout_marginBottom="16dp"/>
+                android:layout_marginTop="5dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/voltly_blush"
+                android:layout_marginTop="18dp"
+                android:layout_marginBottom="18dp"/>
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Final Cost After Rebate"
-                android:textColor="@color/voltly_muted"
-                android:textSize="14sp"/>
+                android:text="FINAL COST AFTER REBATE"
+                android:textColor="@color/voltly_claret"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"/>
 
             <TextView
                 android:id="@+id/finalCostText"
@@ -182,25 +285,64 @@
                 android:layout_height="wrap_content"
                 android:text="RM 0.00"
                 android:textColor="@color/voltly_claret"
-                android:textSize="28sp"
-                android:textStyle="bold"/>
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your estimated amount to pay"
+                android:textColor="@color/voltly_muted"
+                android:textSize="12sp"
+                android:layout_marginTop="3dp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_white_card"
+            android:padding="16dp"
+            android:layout_marginTop="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A LITTLE ENERGY-SAVING TIP"
+                android:textColor="@color/voltly_claret"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.06"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Switch off unused electrical appliances and lights. Small everyday habits can help reduce your electricity consumption!"
+                android:textColor="@color/voltly_text"
+                android:textSize="13sp"
+                android:lineSpacingExtra="3dp"
+                android:layout_marginTop="8dp"/>
 
         </LinearLayout>
 
         <Button
             android:id="@+id/historyButton"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="55dp"
             android:text="View Bill History"
-            android:layout_marginTop="24dp"
+            android:textSize="15sp"
+            android:layout_marginTop="26dp"
             android:backgroundTint="@color/voltly_claret"
             android:textColor="@color/voltly_white"/>
 
         <Button
             android:id="@+id/aboutButton"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="55dp"
             android:text="About Voltly"
+            android:textSize="15sp"
             android:layout_marginTop="8dp"
             android:backgroundTint="@color/voltly_claret"
             android:textColor="@color/voltly_white"/>
