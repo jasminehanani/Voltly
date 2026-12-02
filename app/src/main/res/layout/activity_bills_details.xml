@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/voltly_blush"
+    android:fillViewport="true"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Voltly Logo -->
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="6dp"
+            android:src="@drawable/voltly_logo"
+            android:contentDescription="Voltly logo"
+            android:scaleType="fitCenter" />
+
+        <!-- Subtitle -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="Your electricity bill details"
+            android:textColor="@color/voltly_text"
+            android:textSize="14sp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Page Heading -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bill Details"
+            android:textColor="@color/voltly_claret"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="View your saved electricity bill information."
+            android:textColor="@color/voltly_text"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@color/voltly_white"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Billing Month"
+                android:textColor="@color/voltly_muted"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/detailMonth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="November"
+                android:textColor="@color/voltly_claret"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:background="#E8D5DC" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Electricity Usage"
+                android:textColor="@color/voltly_muted"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/detailUnits"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="100 kWh"
+                android:textColor="@color/voltly_text"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:background="#E8D5DC" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Total Charges"
+                android:textColor="@color/voltly_muted"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/detailTotalCharges"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="RM 21.80"
+                android:textColor="@color/voltly_text"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:background="#E8D5DC" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rebate Percentage"
+                android:textColor="@color/voltly_muted"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/detailRebate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="2%"
+                android:textColor="@color/voltly_text"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:background="#E8D5DC" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Final Cost After Rebate"
+                android:textColor="@color/voltly_muted"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/detailFinalCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="RM 21.36"
+                android:textColor="@color/voltly_claret"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@color/voltly_white"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Record Information"
+                android:textColor="@color/voltly_claret"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="Date Created"
+                android:textColor="@color/voltly_muted"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/detailCreatedAt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="30 Nov 2026, 11:00 PM"
+                android:textColor="@color/voltly_text"
+                android:textSize="15sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="Last Updated"
+                android:textColor="@color/voltly_muted"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/detailUpdatedAt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="30 Nov 2026, 11:37 PM"
+                android:textColor="@color/voltly_text"
+                android:textSize="15sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="Number of Overwrites"
+                android:textColor="@color/voltly_muted"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/detailUpdateCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="1 time"
+                android:textColor="@color/voltly_claret"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/editBillButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Edit Bill"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/voltly_claret"
+            android:textColor="@color/voltly_white" />
+
+        <Button
+            android:id="@+id/deleteBillButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Delete Bill"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/voltly_claret"
+            android:textColor="@color/voltly_white" />
+
+        <Button
+            android:id="@+id/backToHistoryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="8dp"
+            android:text="Back to History"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/voltly_claret"
+            android:textColor="@color/voltly_white" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="voltly_claret">#7F1734</color>
+    <color name="voltly_blush">#FFF0F5</color>
+    <color name="voltly_yellow">#FFC400</color>
+    <color name="voltly_white">#FFFFFF</color>
+    <color name="voltly_text">#321923</color>
+    <color name="voltly_muted">#858585</color>
+</resources>
